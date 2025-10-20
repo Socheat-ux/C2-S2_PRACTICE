@@ -1,0 +1,85 @@
+<!-- Write your code here -->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products</title>
+</head>
+<style>
+     body{
+        background-color: rgb(255, 184, 194);  
+
+    }
+    nav {
+        position: sticky;
+        top: 5px;
+        color: white;
+        text-align: right;
+        padding: 15px 5px;
+    }
+    nav a{
+        color: rgb(80, 62, 184);
+        margin: 0 15px;
+        font-weight: bold;
+        font-size: 1rem;
+        text-decoration: none;
+    }
+    .products-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        padding: 40px;
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    .product-card {
+        background-color: #ffb0b0;
+        border-radius: 12px;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .product-card img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+        margin-bottom: 10px;
+    }
+</style>
+    
+<body>
+    <nav>
+        <a href="./home.html">Home</a>
+        <span class="separator"></span>
+        <a href="./about.html">About Us</a>
+        <a href="./server.html">Our Products</a>
+        <a href="./contact.html">Contact</a>
+    </nav>
+
+    <section id="server">
+        <h1 style="color: blueviolet;">Our Best Selling products</h1>
+        <div class="products-container">
+            <div class="product-card">
+                <img src="../image/pic4.jpg">
+                <h3>For Troubled Skin</h3>
+                <p>Follow this step to get clear skin</p>
+            </div>
+
+            <div class="product-card">
+                <img src="../image/pic5.avif">
+                <h3>Hydra Cream</h3>
+                <p>Deep hydration for smooth, radiant skin.</p>
+            </div>
+
+            <div class="product-card">
+                <img src="../image/pic2.webp">
+                <h3>Soothing Toner</h3>
+                <p>Balances and refreshes your skin naturally.</p>
+            </div>
+        </div>
+
+    </section>
+</body>
